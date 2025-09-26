@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--Link CSS-->
+    <link rel="stylesheet" href="style.css">
+
+    <title>PROJETO - CONVERSOR DE MOEDA</title>
+</head>
+
+<body>
+    <header>
+        <h1>CONVERSOR DE MOEDA</h1>
+        <main>
+            <label>
+                Converter <b>de</b>
+                <select class="currency-select-de">
+                    <option value="real">R$ Real</option>
+                    <option value="dolar">US$ Dólar americano</option>
+                    <option value="euro">€ Euro</option>
+                    <option value="libra">£ Libra</option>
+                    <option value="bitcoin">₿ Bitcoin</option>
+                    <option value="iene">￥ Iene</option>
+                </select>
+            </label>
+
+            <label>
+                Converter <b>para</b>
+                <select class="currency-select">
+                    <option value="dolar">US$ Dólar americano</option>
+                    <option value="real">R$ Real</option>
+                    <option value="euro">€ Euro</option>
+                    <option value="libra">£ Libra</option>
+                    <option value="bitcoin">₿ Bitcoin</option>
+                    <option value="iene">￥ Iene</option>
+                </select>
+            </label>
+
+            <label>
+                Valor
+                <input class="input-currency" placeholder="">
+            </label>
+
+            <button class="convert-button">CONVERTER</button>
+
+            <section>
+                <div class="currency-box">
+                    <img class="currency-img-one" src="img/icon-brasil.png" alt="moeda real">
+                    <p class="currency" id="currency-name-box">Real</p>
+                    <p class="currency-value-to-convert">R$ 0,00</p>
+                </div>
+
+                <img class="seta-img" src="img/icon-seta flecha.png">
+
+                <div class="currency-box">
+                    <img class="currency-img" src="img/icon-estado unidos.png" alt="moeda dólar">
+                    <p class="currency" id="currency-name">Dólar americano</p>
+                    <p class="currency-value">US$ 0.0</p>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <p class="footer-paragrafo">© 2025 Thiago Soares - Todos os direitos reservados.</p>
+        </footer>
+    </header>
+
+</body>
+<script src="javascript.js"></script>
+
+</html>
